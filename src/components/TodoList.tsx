@@ -43,7 +43,7 @@ export function TodoList() {
       <div className="max-w-2xl mx-auto mt-8 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-md">
         <div className="text-center py-8">
           <div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-blue-500 mx-auto"></div>
-          <p className="mt-4 text-gray-600 dark:text-gray-300">Loading todos...</p>
+          <p className="mt-4 text-gray-600 dark:text-gray-300">Loading todos....</p>
         </div>
       </div>
     );
