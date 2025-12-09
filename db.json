@@ -1,0 +1,10 @@
+{
+  "todos": [
+    {
+      "id": "7abc",
+      "title": "TASK 1",
+      "completed": false,
+      "createdAt": "2025-12-09T04:57:40.060Z"
+    }
+  ]
+}
